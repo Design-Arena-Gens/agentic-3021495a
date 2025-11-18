@@ -1,0 +1,19 @@
+:root{--bg:#0f172a;--card:#111827;--text:#e5e7eb;--muted:#9ca3af;--primary:#22d3ee;--accent:#a78bfa}
+*{box-sizing:border-box}
+html,body{padding:0;margin:0;background:var(--bg);color:var(--text);font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif}
+.container{max-width:1200px;margin:0 auto;padding:20px}
+.app-header{background:linear-gradient(90deg,var(--card) 0%, #0b1220 100%);border-bottom:1px solid #1f2937}
+.app-header h1{margin:0;font-size:20px;color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.card{background:var(--card);border:1px solid #1f2937;border-radius:12px;padding:16px;box-shadow:0 10px 25px rgba(0,0,0,0.2)}
+.card h3{margin:0 0 12px 0;font-size:16px;color:#e5e7eb}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.kpi{background:var(--card);border:1px solid #1f2937;border-radius:12px;padding:16px}
+.kpi .label{color:var(--muted);font-size:12px}
+.kpi .value{font-size:24px;font-weight:700;color:#fff}
+.footer{border-top:1px solid #1f2937;color:var(--muted)}
+.section-title{font-size:18px;color:#fff;margin:12px 0}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border-bottom:1px solid #1f2937;padding:10px;text-align:left}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;border:1px solid #334155;color:#cbd5e1}
+.loading{opacity:0.7}
